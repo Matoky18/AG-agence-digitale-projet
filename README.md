@@ -31,7 +31,7 @@ Aucune installation de dépendances npm n'est nécessaire.
 - Déplier les descriptions des services à l'aide des flèches.
 - Consulter les témoignages et l'interface de contact.
 
-**Limites actuelles :** le formulaire de contact et les boutons de demande de devis ne sont pas reliés à un service de traitement. Le site ne comporte ni backend ni base de données.
+**Limites actuelles :** ce projet est uniquement une démonstration frontend. Le formulaire de contact et les boutons de demande de devis ne sont pas reliés à un service de traitement. Le site ne comporte ni backend ni base de données.
 
 ## Technologies utilisées
 
