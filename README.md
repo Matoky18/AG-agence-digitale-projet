@@ -1,48 +1,57 @@
 # AG — Agence Digitale
 
-Site vitrine responsive présentant une agence digitale, ses services et son identité visuelle. Ce projet frontend vise à structurer une présentation professionnelle et à faciliter la navigation des visiteurs.
+Site vitrine responsive présentant les services et l'identité d'une agence digitale, conçu pour faciliter la découverte de ses prestations et la prise de contact.
 
 ## Démonstration
 
-[Consulter le site sur Vercel](https://ag-agence-digitale-projet.vercel.app/)
+[Voir le site en ligne](https://ag-agence-digitale-projet.vercel.app/)
 
-## Technologies
+## Prérequis et installation
 
-- HTML5 : structure et contenu des sections.
-- CSS3 : mise en page, styles et adaptation aux écrans.
-- JavaScript natif : interactions et manipulation du DOM.
-- Boxicons : icônes.
-- Google Fonts : typographie.
+- Git (pour cloner le dépôt).
+- Un navigateur web moderne.
+- Une connexion Internet pour charger les polices et les icônes externes.
 
-## Fonctionnalités
+Cloner le projet :
 
-- Navigation par ancres entre les sections.
-- Menu mobile interactif.
-- Carrousel horizontal de présentation de l'agence avec boutons précédent et suivant.
-- Déploiement et réduction des descriptions des services.
-- Présentation des services et des témoignages.
-- Interface de contact.
+```bash
+git clone https://github.com/Matoky18/AG-agence-digitale-projet.git
+cd AG-agence-digitale-projet
+```
+
+Ouvrir le fichier `index.html` dans le navigateur. Il est également possible d'utiliser l'extension Live Server de Visual Studio Code.
+
+Aucune installation de dépendances npm n'est nécessaire.
+
+## Utilisation
+
+- Naviguer entre les sections Accueil, À propos, Services et Contact.
+- Sur mobile, ouvrir le menu de navigation avec l'icône dédiée.
+- Parcourir les cartes de présentation de l'agence avec les boutons Précédent et Suivant.
+- Déplier les descriptions des services à l'aide des flèches.
+- Consulter les témoignages et l'interface de contact.
+
+**Limites actuelles :** le formulaire de contact et les boutons de demande de devis ne sont pas reliés à un service de traitement. Le site ne comporte ni backend ni base de données.
+
+## Technologies utilisées
+
+- HTML5 — structure et contenu.
+- CSS3 — mise en page et responsive design.
+- JavaScript natif — manipulation du DOM et interactions.
+- Boxicons — icônes.
+- Google Fonts — typographie.
+- Vercel — hébergement de la démonstration.
 
 ## Structure du projet
 
 | Fichier ou dossier | Rôle |
 | --- | --- |
-| `index.html` | Structure et contenu du site |
-| `style.css` | Styles et responsive design |
-| `script.js` | Gestion des interactions |
+| `index.html` | Structure et contenu |
+| `style.css` | Styles et adaptation aux écrans |
+| `script.js` | Interactions utilisateur |
 | `image/` | Images et illustrations |
-| `icon/` | Ressources graphiques et icônes |
+| `icon/` | Ressources graphiques |
 
-## Lancement en local
+## Licence
 
-1. Cloner ou télécharger ce dépôt.
-2. Ouvrir le dossier dans Visual Studio Code.
-3. Ouvrir `index.html` dans un navigateur, ou utiliser l'extension Live Server.
-
-Aucune installation de dépendances npm n'est nécessaire. Une connexion Internet permet de charger les polices et icônes externes.
-
-## Périmètre et améliorations possibles
-
-Le projet est un site frontend statique, sans serveur ni base de données. L'interface de contact n'est pas connectée à un service d'envoi. Les boutons de demande de devis ne disposent pas encore d'un traitement associé.
-
-Les prochaines améliorations possibles concernent la gestion réelle des demandes de contact, l'accessibilité des interactions et la validation des champs du formulaire.
+Aucune licence open source n'est actuellement déclarée dans ce dépôt.
